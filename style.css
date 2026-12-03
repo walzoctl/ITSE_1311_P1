@@ -181,7 +181,14 @@ footer li{
 
 footer a{
     color: #eee;
-    text-decoration: none;
 }
-
-
+@media all and (max-width: 700px) {
+    section[id="featured"] > li {
+        width: 46vw;
+    }
+}
+@media all and (max-width: 400px) {
+    section[id="featured"] > li {
+        width: 92vw;
+    }
+}
